@@ -1,5 +1,5 @@
 ---
-title: Your first seed
+title: Your first seed 第一篇测试博客
 ---
 
 ### Welcome!
