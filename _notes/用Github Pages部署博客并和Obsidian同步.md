@@ -20,6 +20,7 @@ https://maximevaillancourt.com/blog/setting-up-your-own-digital-garden-with-jeky
 2.获取token，
 https://dg-docs.ole.dev/advanced/fine-grained-access-token/
 3.安装Enveloppe插件。
+https://enveloppe.ovh/
 4.开始在obsidian里写作。
 5.设置元数据。share: true
 6.ctrl+p，调用Upload single current active note 命令，发布。
