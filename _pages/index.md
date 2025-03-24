@@ -5,15 +5,14 @@ id: home
 permalink: /
 ---
 
-# Welcome! 🌱
+# Hello 
 
 <p style="padding: 3em 1em; background: #f5f7ff; border-radius: 4px;">
-  Take a look at <span style="font-weight: bold">[[Your first note]]</span> to get started on your exploration.
+  MC Ride (Death Grips) stated although he has favorite musicians such as Jimi Hendrix, he is more inspired by himself and his internal struggles rather than human achievements.
 </p>
 
-This digital garden template is free, open-source, and [available on GitHub here](https://github.com/maximevaillancourt/digital-garden-jekyll-template).
+Death Grips的主唱MC Ride表示，尽管他也有很喜欢的音乐家，比如吉米·亨德里克斯，但比起人类的成就，他更多地受到自己及自己内心挣扎的激励。
 
-The easiest way to get started is to read this [step-by-step guide explaining how to set this up from scratch](https://maximevaillancourt.com/blog/setting-up-your-own-digital-garden-with-jekyll).
 
 <strong>Recently updated notes</strong>
 
