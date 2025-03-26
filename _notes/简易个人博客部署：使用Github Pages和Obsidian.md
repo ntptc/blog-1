@@ -10,13 +10,12 @@ date: 2025-03-26
 
 # Github Pages配置
 
-1.注册Github。了解基本概念。<br>
-参见：https://www.youtube.com/watch?v=ARU-ZD9pfO4
-2.挑选一个网站模板，用它生成一个自己的仓库。<br>
-https://maximevaillancourt.com/blog/setting-up-your-own-digital-garden-with-jekyll
-3.做好设置。这里有个关键设置：设置-选择Github actions（工作流），然后要选择Deploy Jekyll with GitHub Pages这个workflow（需要搜索下，当时我做完前几步默认显示是Jekyll，结果总是部署不成功）。<br>
-4.去Code页面修改文档，会自动触发action。<br>
-5.静态博客发布成功。<br>
+1.注册Github。了解基本概念。参见：https://www.youtube.com/watch?v=ARU-ZD9pfO4
+2.挑选一个网站模板，用它生成一个自己的仓库。https://maximevaillancourt.com/blog/setting-up-your-own-digital-garden-with-jekyll
+3.做好设置。这里有个关键设置：设置-选择Github actions（工作流），然后要选择Deploy Jekyll with GitHub Pages这个workflow
+（需要搜索下，当时我做完前几步默认显示是Jekyll，结果总是部署不成功）。
+4.去Code页面修改文档，会自动触发action。
+5.静态博客发布成功。
 
 # Obsidian同步
 
